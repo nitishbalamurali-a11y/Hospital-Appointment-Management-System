@@ -1,0 +1,19 @@
+{
+    "patients": {
+        "P101": {
+            "name": "Rahul",
+            "age": 25,
+            "phone": "9876543210"
+        }
+    },
+    "appointments": [
+        {
+            "id": "A0001",
+            "patient_id": "P101",
+            "doctor": "Dr. Kumar",
+            "specialty": "Cardiology",
+            "date_time": "2026-12-21 11:30",
+            "status": "Cancelled"
+        }
+    ]
+}
